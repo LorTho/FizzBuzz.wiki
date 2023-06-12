@@ -56,6 +56,8 @@ Bei jedem Response wir ebenfalls ein Status-Code mitgegeben.
 
 Nachschlagewerk: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status#information_responses
 
+mit Katzen:      https://http.cat
+
 ### Zustandslosigkeit
 
 HTTP ist zustandslos, was bedeutet, dass jede Anfrage und Antwort unabhängig voneinander ist und keine Informationen über vorherige Anfragen oder Zustände enthält. Um dennoch Zustände zu verwalten, können Mechanismen wie Cookies verwendet werden, um Daten zwischen Client und Server zu speichern.
